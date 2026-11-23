@@ -5,20 +5,20 @@
 class Slr < Formula
   desc "slr"
   homepage "https://github.com/sikalabs/slr"
-  version "0.52.0"
+  version "0.53.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sikalabs/slr/releases/download/v0.52.0/slr_v0.52.0_darwin_amd64.tar.gz"
-      sha256 "94481f6a9f7080c2ba100375b5a70e06b789ef0684b501ff9c1ad6ecffcf9289"
+      url "https://github.com/sikalabs/slr/releases/download/v0.53.1/slr_v0.53.1_darwin_amd64.tar.gz"
+      sha256 "86d23e2b525ec2e42d7ad7c773e76d4eefc57b0354feb6c6ee7564e58e5edd31"
 
       define_method(:install) do
         bin.install "slr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sikalabs/slr/releases/download/v0.52.0/slr_v0.52.0_darwin_arm64.tar.gz"
-      sha256 "abf8eac56299ce1a12a6c8943e41d54bf1fee0f6b14d0f9e20be2623764de568"
+      url "https://github.com/sikalabs/slr/releases/download/v0.53.1/slr_v0.53.1_darwin_arm64.tar.gz"
+      sha256 "2526d0f087d81f4c24993d2039b46ca094c579b8b01409023d88adff96fd4b09"
 
       define_method(:install) do
         bin.install "slr"
@@ -28,15 +28,15 @@ class Slr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sikalabs/slr/releases/download/v0.52.0/slr_v0.52.0_linux_amd64.tar.gz"
-      sha256 "cbc953608c636ec4b5cad81c197c3a73e282e91986440bff3d58a3ee93bb14d2"
+      url "https://github.com/sikalabs/slr/releases/download/v0.53.1/slr_v0.53.1_linux_amd64.tar.gz"
+      sha256 "60e2157c98cf4f7edbd1abac642c9edcbb660d282dfe6baa736b7dab2ebf6df2"
       define_method(:install) do
         bin.install "slr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sikalabs/slr/releases/download/v0.52.0/slr_v0.52.0_linux_arm64.tar.gz"
-      sha256 "a7f38044af20102adebc703673953c68fc07dfc750f4e45798b0a12cd0389357"
+      url "https://github.com/sikalabs/slr/releases/download/v0.53.1/slr_v0.53.1_linux_arm64.tar.gz"
+      sha256 "a84eb5787873d401cb44472184a65ce3920e04ea4adc7645cc78a311431a4923"
       define_method(:install) do
         bin.install "slr"
       end
