@@ -5,20 +5,20 @@
 class Slu < Formula
   desc "SikaLabs Utils"
   homepage "https://github.com/sikalabs/slu"
-  version "0.105.0"
+  version "0.106.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sikalabs/slu/releases/download/v0.105.0/slu_v0.105.0_darwin_amd64.tar.gz"
-      sha256 "c56ef9f3bf76e880a7efa75c595e33942b03843d8bbd78a4ae1112f288d47b82"
+      url "https://github.com/sikalabs/slu/releases/download/v0.106.0/slu_v0.106.0_darwin_amd64.tar.gz"
+      sha256 "4cc9515724775bb936abb8509d66f76573af18c69809ba002ee907dc96607dfc"
 
       define_method(:install) do
         bin.install "slu"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sikalabs/slu/releases/download/v0.105.0/slu_v0.105.0_darwin_arm64.tar.gz"
-      sha256 "8061b3bcc68c1f0c582521b42e09169464499bb64451de254259b459cf40e57b"
+      url "https://github.com/sikalabs/slu/releases/download/v0.106.0/slu_v0.106.0_darwin_arm64.tar.gz"
+      sha256 "cdbee48cd14422c06ce79c1e1dface0d9af64154fe3de058c443ae1a44b8fa3d"
 
       define_method(:install) do
         bin.install "slu"
@@ -28,15 +28,15 @@ class Slu < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sikalabs/slu/releases/download/v0.105.0/slu_v0.105.0_linux_amd64.tar.gz"
-      sha256 "235f46289ea80d53ae2f4138e1b76f77ca584fba9a23443755197648255120a2"
+      url "https://github.com/sikalabs/slu/releases/download/v0.106.0/slu_v0.106.0_linux_amd64.tar.gz"
+      sha256 "7cdad151ed09527a8f02c490ccb795576ccf4ad4d05683db5e2936acd0729aef"
       define_method(:install) do
         bin.install "slu"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sikalabs/slu/releases/download/v0.105.0/slu_v0.105.0_linux_arm64.tar.gz"
-      sha256 "de35791725211fcfd81558c533a00f58d93e4c91ca7c329cf447b40e0b23137c"
+      url "https://github.com/sikalabs/slu/releases/download/v0.106.0/slu_v0.106.0_linux_arm64.tar.gz"
+      sha256 "e8dd9d08b06cfc82bc599af30e653d96586f9171e74e1e403f6e745ce632fe60"
       define_method(:install) do
         bin.install "slu"
       end
