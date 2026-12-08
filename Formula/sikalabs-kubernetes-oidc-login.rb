@@ -5,20 +5,20 @@
 class SikalabsKubernetesOidcLogin < Formula
   desc "sikalabs-kubernetes-oidc-login is a simple command-line tool that performs OIDC login and outputs Kubernetes ExecCredential for kubectl. It allows users to authenticate with an OIDC provider and obtain the necessary credentials to access Kubernetes clusters."
   homepage "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.3.0/sikalabs-kubernetes-oidc-login_v0.3.0_darwin_amd64.tar.gz"
-      sha256 "5917900a4c4c2b4c8284238c56f815fc6a46f945525217e9996cd3665e75530a"
+      url "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.4.0/sikalabs-kubernetes-oidc-login_v0.4.0_darwin_amd64.tar.gz"
+      sha256 "90187c3d26355567b6dabad63f1e240185f7474490f1d16aa1e2088fbada15e1"
 
       define_method(:install) do
         bin.install "sikalabs-kubernetes-oidc-login"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.3.0/sikalabs-kubernetes-oidc-login_v0.3.0_darwin_arm64.tar.gz"
-      sha256 "458e775c3ecddf67b3d8bb7f4f5c358a9e0828bde6e1fd15cffcd237bd563dae"
+      url "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.4.0/sikalabs-kubernetes-oidc-login_v0.4.0_darwin_arm64.tar.gz"
+      sha256 "2c4e448553f5c991b993353aa762efbcc8d0733780ef09a27457df8182b89de7"
 
       define_method(:install) do
         bin.install "sikalabs-kubernetes-oidc-login"
@@ -28,15 +28,15 @@ class SikalabsKubernetesOidcLogin < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.3.0/sikalabs-kubernetes-oidc-login_v0.3.0_linux_amd64.tar.gz"
-      sha256 "335d685aeeac26a227cb6860f4ad29f8902e39e6d8c9402f8d6e2e719b86ce08"
+      url "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.4.0/sikalabs-kubernetes-oidc-login_v0.4.0_linux_amd64.tar.gz"
+      sha256 "1b40ca8806c7e27717502eaf5e48733c33914f3374495e3924ab25bfcbef9d7b"
       define_method(:install) do
         bin.install "sikalabs-kubernetes-oidc-login"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.3.0/sikalabs-kubernetes-oidc-login_v0.3.0_linux_arm64.tar.gz"
-      sha256 "1a31dc1e17c168c1e58ff273a127493fb8a6cd915095da4815686f57e4234ffb"
+      url "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.4.0/sikalabs-kubernetes-oidc-login_v0.4.0_linux_arm64.tar.gz"
+      sha256 "d6aea2c3d310e9696a97f5d41d13542e69e012fcb3e7679dad51f5ef817d5c19"
       define_method(:install) do
         bin.install "sikalabs-kubernetes-oidc-login"
       end
